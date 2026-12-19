@@ -1,4 +1,5 @@
 # Bir Masal, Bin Hayal
+[🌐 Web Sitesini Ziyaret Et](https://yarenatila.github.io/bir-masal-bin-hayal-final/)
 
 Medipol Üniversitesi · Görsel İletişim Tasarımı · Programlamaya Giriş final projesi
 
@@ -42,9 +43,11 @@ Gökten Düşen Üç Elma masalında **filiz** veya **hazineleri**, Kırmızı U
 
 İlk çiftte kız, baba ve saray iki farklı aile hikâyesini birbirine bağlıyor. Ayşecik’in babası saraya süt götürürken Kıymetli Tuz’daki baba padişahtır. Sözcüklerin ortak olması karakterlerin aynı rolü oynadığı anlamına gelmez. Sonuçlar bu sekiz anlatıma ve kullanılan sözlüğe özgüdür.
 
-![Sekiz masalın sözcük benzerliği](Denetimli-Sonuclar/03-benzerlik.png)
+![Sekiz masalın sözcük benzerliği](03-benzerlik.png)
 
-[Sonuç klasörü](Denetimli-Sonuclar/) beş görsel, yedi CSV tablosu ve bağımsız Okuma Pusulası sayfasını içerir. [Sözlük](Denetimli-Sonuclar/06-sozluk.csv) temel biçimleri, [kullanım tablosu](Denetimli-Sonuclar/07-kullanimlar.csv) her kullanımın bağlamını ve hesaba katılıp katılmadığını gösterir.
+Depo ana dizininde beş görsel, yedi CSV tablosu ve bağımsız [Okuma Pusulası](https://yarenatila.github.io/bir-masal-bin-hayal-final/Okuma-Pusulasi.html) sayfası bulunur.
+
+[Sözlük](06-sozluk.csv) temel biçimleri, [kullanım tablosu](07-kullanimlar.csv) her kullanımın bağlamını ve hesaba katılıp katılmadığını gösterir.
 
 ## Kaynaklar ve katkılar
 
