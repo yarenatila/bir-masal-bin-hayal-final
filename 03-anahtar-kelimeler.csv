@@ -1,0 +1,41 @@
+﻿Masal,Sıra,Kelime,Adet,TF-IDF
+Yürek Ana,1,ana,15,0.2419170385780887
+Yürek Ana,2,yiğit,7,0.2293273673117727
+Yürek Ana,3,on,4,0.18576350797462082
+Yürek Ana,4,kardeş,7,0.1658478525483589
+Yürek Ana,5,ay,3,0.16336860488522492
+Gökten Düşen Üç Elma,1,ağaç,8,0.2362997792322937
+Gökten Düşen Üç Elma,2,bahçe,7,0.22605329844326633
+Gökten Düşen Üç Elma,3,elma,7,0.22605329844326633
+Gökten Düşen Üç Elma,4,kadın,5,0.2002342289284682
+Gökten Düşen Üç Elma,5,filiz,4,0.1831113931158766
+Kırmızı Uçurtma Masalı,1,uçurtma,10,0.2528468547612864
+Kırmızı Uçurtma Masalı,2,alper,7,0.2255397195300461
+Kırmızı Uçurtma Masalı,3,sevim,6,0.21373789960530912
+Kırmızı Uçurtma Masalı,4,kırmızı,4,0.1826953755177158
+Kırmızı Uçurtma Masalı,5,hediye,3,0.16067035416551886
+Ayşecik ile Yasemin Sultan,1,ayşecik,8,0.2519628997227036
+Ayşecik ile Yasemin Sultan,2,yasemin,8,0.2519628997227036
+Ayşecik ile Yasemin Sultan,3,sultan,9,0.21924123509346455
+Ayşecik ile Yasemin Sultan,4,kız,6,0.19143753568521024
+Ayşecik ile Yasemin Sultan,5,saray,7,0.17431633948115502
+Dipsiz Kuyu,1,kuyu,6,0.21265009398682908
+Dipsiz Kuyu,2,karanlık,4,0.1817655588762803
+Dipsiz Kuyu,3,delikanlı,5,0.16657852514922755
+Dipsiz Kuyu,4,alt,3,0.15985263248720546
+Dipsiz Kuyu,5,taht,3,0.15985263248720546
+Sihirli Nar,1,murat,7,0.2362614178875632
+Sihirli Nar,2,nar,7,0.2362614178875632
+Sihirli Nar,3,gülnaz,5,0.20927641030699598
+Sihirli Nar,4,sultan,5,0.17538996476866905
+Sihirli Nar,5,büyülü,3,0.16830829517186405
+Vadideki Nine,1,anne,10,0.2536113566931419
+Vadideki Nine,2,vadi,7,0.22622165623617463
+Vadideki Nine,3,delikanlı,10,0.21254610995139736
+Vadideki Nine,4,nine,7,0.18959140334531174
+Vadideki Nine,5,ceylan,3,0.16115615335122524
+Kıymetli Tuz,1,kız,13,0.23628916629553412
+Kıymetli Tuz,2,tuz,4,0.18872524447777542
+Kıymetli Tuz,3,yemek,4,0.18872524447777542
+Kıymetli Tuz,4,küçük,6,0.14000011152739267
+Kıymetli Tuz,5,sevgi,6,0.14000011152739267
